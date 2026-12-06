@@ -1,0 +1,37 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools
+      - name: Fetch fonts
+        run: |
+          mkdir -p fonts
+          base=https://raw.githubusercontent.com/google/fonts/main/ofl
+          curl -sfL "$base/instrumentserif/InstrumentSerif-Regular.ttf" -o fonts/InstrumentSerif-Regular.ttf
+          curl -sfL "$base/intertight/InterTight%5Bwght%5D.ttf" -o fonts/InterTight.ttf
+          curl -sfL "$base/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf" -o fonts/JetBrainsMono.ttf
+      - name: Build stats
+        env:
+          # STATS_TOKEN (a personal token) also counts private contributions; GITHUB_TOKEN only sees public ones
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/stats.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-*.svg
+          git diff --cached --quiet || git commit -m "Update stats" && git push
