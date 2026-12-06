@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" alt="Eyad Elhusainy, UI/UX designer and 3D artist" width="100%">
 </picture>
 
-I'm Eyad. I design interfaces and make 3D things, mostly in Figma and Blender. Right now I'm a UI/UX designer and 3D artist at Magical Gap.
+I'm Eyad. I design interfaces and make 3D things, mostly in Blender and Figma. Right now I'm a UI/UX designer and 3D artist at Magical Gap.
 
 I studied biomedical engineering, which is why some of the projects below are medical apps and simulators.
 
