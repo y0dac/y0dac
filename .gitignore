@@ -1,0 +1,6 @@
+.preview.html
+preview.sh
+rive/
+fonts/
+__pycache__/
+.DS_Store
