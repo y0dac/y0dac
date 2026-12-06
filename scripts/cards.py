@@ -270,7 +270,7 @@ if __name__ == "__main__":
     only = sys.argv[1:]
     for c in CARDS:
         if only and c[0] not in only: continue
-        for th in BASE:
+        for th in ("dark",):
             p = os.path.join(OUT, f"{c[0]}-{th}.svg")
             open(p, "w").write(card(*c, th))
             print(f"{c[0]}-{th}.svg", os.path.getsize(p) // 1024, "KB")

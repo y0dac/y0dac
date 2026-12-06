@@ -8,8 +8,8 @@ I'm Eyad. I design interfaces and make 3D things, mostly in Blender and Figma. R
 ### Design and 3D
 
 <p>
-<a href="https://www.behance.net/gallery/111022539/Haunted-Dorms-Alone-In-Inferno"><img src="assets/cards/haunted-dorms-light.svg#gh-light-mode-only" alt="Haunted Dorms: a horror adventure game set in the dorms of Assiut STEM school. Unity and Blender." width="49%"><img src="assets/cards/haunted-dorms-dark.svg#gh-dark-mode-only" alt="Haunted Dorms: a horror adventure game set in the dorms of Assiut STEM school. Unity and Blender." width="49%"></a>
-<a href="https://y0dac.github.io/portfolio/"><img src="assets/cards/portfolio-light.svg#gh-light-mode-only" alt="Portfolio: my portfolio site, built with Next.js, Three.js and GSAP." width="49%"><img src="assets/cards/portfolio-dark.svg#gh-dark-mode-only" alt="Portfolio: my portfolio site, built with Next.js, Three.js and GSAP." width="49%"></a>
+<a href="https://www.behance.net/gallery/111022539/Haunted-Dorms-Alone-In-Inferno"><img src="assets/cards/haunted-dorms-dark.svg" alt="Haunted Dorms: a horror adventure game set in the dorms of Assiut STEM school. Unity and Blender." width="49%"></a>
+<a href="https://y0dac.github.io/portfolio/"><img src="assets/cards/portfolio-dark.svg" alt="Portfolio: my portfolio site, built with Next.js, Three.js and GSAP." width="49%"></a>
 </p>
 
 ### Biomedical engineering
@@ -17,25 +17,30 @@ I'm Eyad. I design interfaces and make 3D things, mostly in Blender and Figma. R
 I studied biomedical engineering. These are the medical apps, simulators and models I built along the way.
 
 <p>
-<a href="https://github.com/y0dac/Joints-Simulator"><img src="assets/cards/joints-simulator-light.svg#gh-light-mode-only" alt="Joints Simulator: an educational app that shows how human joints move. Godot and Blender." width="49%"><img src="assets/cards/joints-simulator-dark.svg#gh-dark-mode-only" alt="Joints Simulator: an educational app that shows how human joints move. Godot and Blender." width="49%"></a>
-<a href="https://github.com/y0dac/ReHub"><img src="assets/cards/rehub-light.svg#gh-light-mode-only" alt="ReHub: a rehabilitation app made with Flutter." width="49%"><img src="assets/cards/rehub-dark.svg#gh-dark-mode-only" alt="ReHub: a rehabilitation app made with Flutter." width="49%"></a>
+<a href="https://github.com/y0dac/Joints-Simulator"><img src="assets/cards/joints-simulator-dark.svg" alt="Joints Simulator: an educational app that shows how human joints move. Godot and Blender." width="49%"></a>
+<a href="https://github.com/y0dac/ReHub"><img src="assets/cards/rehub-dark.svg" alt="ReHub: a rehabilitation app made with Flutter." width="49%"></a>
 </p>
 
 <p>
-<a href="https://github.com/y0dac/Medical-SP-and-ML"><img src="assets/cards/medical-sp-ml-light.svg#gh-light-mode-only" alt="Medical SP and ML: signal processing and machine learning on medical data, in Python." width="49%"><img src="assets/cards/medical-sp-ml-dark.svg#gh-dark-mode-only" alt="Medical SP and ML: signal processing and machine learning on medical data, in Python." width="49%"></a>
-<a href="https://github.com/y0dac/Hospital-Managment-Website"><img src="assets/cards/hospital-management-light.svg#gh-light-mode-only" alt="Hospital Management: records and scheduling for a hospital. Python and SQL." width="49%"><img src="assets/cards/hospital-management-dark.svg#gh-dark-mode-only" alt="Hospital Management: records and scheduling for a hospital. Python and SQL." width="49%"></a>
+<a href="https://github.com/y0dac/Medical-SP-and-ML"><img src="assets/cards/medical-sp-ml-dark.svg" alt="Medical SP and ML: signal processing and machine learning on medical data, in Python." width="49%"></a>
+<a href="https://github.com/y0dac/Hospital-Managment-Website"><img src="assets/cards/hospital-management-dark.svg" alt="Hospital Management: records and scheduling for a hospital. Python and SQL." width="49%"></a>
 </p>
 
 <p>
-<a href="https://github.com/y0dac/boycott-spread-model"><img src="assets/cards/boycott-spread-model-light.svg#gh-light-mode-only" alt="Boycott Spread Model: a system dynamics and agent-based simulation of a consumer boycott, in Python." width="49%"><img src="assets/cards/boycott-spread-model-dark.svg#gh-dark-mode-only" alt="Boycott Spread Model: a system dynamics and agent-based simulation of a consumer boycott, in Python." width="49%"></a>
+<a href="https://github.com/y0dac/boycott-spread-model"><img src="assets/cards/boycott-spread-model-dark.svg" alt="Boycott Spread Model: a system dynamics and agent-based simulation of a consumer boycott, in Python." width="49%"></a>
 </p>
 
-### On GitHub
+### GitHub stats
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="My GitHub activity over the last 12 months: contributions, commits, pull requests, active days and the contribution calendar." width="100%">
-</picture>
+<p align="center">
+<img src="assets/stats-card.svg" alt="GitHub stats: total stars, commits, pull requests, issues and repositories contributed to." width="64%">
+</p>
+<p align="center">
+<img src="assets/stats-langs.svg" alt="Top languages by commit." width="64%">
+</p>
+<p align="center">
+<img src="assets/stats-streak.svg" alt="Total contributions, current streak and longest streak." width="100%">
+</p>
 
 ### Tools
 
