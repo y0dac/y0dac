@@ -26,9 +26,6 @@ I studied biomedical engineering. These are the medical apps, simulators and mod
 <a href="https://github.com/y0dac/Hospital-Managment-Website"><img src="assets/cards/hospital-management-dark.svg" alt="Hospital Management: records and scheduling for a hospital. Python and SQL." width="49%"></a>
 </p>
 
-<p>
-<a href="https://github.com/y0dac/boycott-spread-model"><img src="assets/cards/boycott-spread-model-dark.svg" alt="Boycott Spread Model: a system dynamics and agent-based simulation of a consumer boycott, in Python." width="49%"></a>
-</p>
 
 ### GitHub stats
 
